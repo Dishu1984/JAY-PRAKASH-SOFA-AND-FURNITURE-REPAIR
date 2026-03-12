@@ -34,11 +34,12 @@ position:fixed;
 top:0;
 width:100%;
 background:rgba(0,0,0,0.9);
-padding:15px 40px;
+padding:15px 6%;
 display:flex;
 justify-content:space-between;
 align-items:center;
 z-index:1000;
+flex-wrap:wrap;
 }
 
 header h1{
@@ -46,11 +47,16 @@ color:#f59e0b;
 font-size:22px;
 }
 
+nav{
+display:flex;
+flex-wrap:wrap;
+}
+
 nav a{
 color:white;
-margin:0 15px;
+margin:8px 12px;
 text-decoration:none;
-font-size:17px;
+font-size:16px;
 position:relative;
 }
 
@@ -72,16 +78,18 @@ width:100%;
 /* HERO */
 
 .hero{
-height:100vh;
+min-height:100vh;
 display:flex;
 align-items:center;
 justify-content:space-between;
-padding:120px 10%;
+padding:120px 8%;
 flex-wrap:wrap;
+gap:40px;
 }
 
 .hero-text{
-max-width:500px;
+flex:1;
+min-width:280px;
 }
 
 .hero-text h2{
@@ -96,6 +104,7 @@ color:#f59e0b;
 .hero-text p{
 margin-bottom:30px;
 color:#ddd;
+line-height:1.6;
 }
 
 .btn{
@@ -116,10 +125,12 @@ transform:scale(1.1);
 /* ICON */
 
 .icon-area{
-font-size:120px;
+font-size:110px;
 display:flex;
 gap:40px;
 animation:float 3s infinite ease-in-out;
+flex-wrap:wrap;
+justify-content:center;
 }
 
 @keyframes float{
@@ -131,12 +142,12 @@ animation:float 3s infinite ease-in-out;
 /* SECTION */
 
 section{
-padding:100px 10%;
+padding:90px 8%;
 }
 
 .title{
 text-align:center;
-font-size:38px;
+font-size:36px;
 margin-bottom:60px;
 color:#f59e0b;
 }
@@ -151,7 +162,7 @@ gap:30px;
 
 .card{
 background:#1e293b;
-padding:25px;
+padding:20px;
 border-radius:15px;
 transition:0.4s;
 }
@@ -169,6 +180,10 @@ border-radius:10px;
 margin-bottom:10px;
 }
 
+.card h3{
+text-align:center;
+}
+
 /* SERVICE TEXT */
 
 .service-text{
@@ -183,7 +198,7 @@ color:#ddd;
 
 .gallery{
 display:grid;
-grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
 gap:20px;
 }
 
@@ -203,13 +218,16 @@ transform:scale(1.05);
 
 .contact{
 background:#1e293b;
-padding:60px;
+padding:50px 30px;
 border-radius:20px;
 text-align:center;
+max-width:700px;
+margin:auto;
 }
 
 .contact p{
 margin:10px 0;
+font-size:17px;
 }
 
 /* FOOTER */
@@ -219,6 +237,7 @@ background:black;
 text-align:center;
 padding:25px;
 margin-top:40px;
+font-size:14px;
 }
 
 /* WHATSAPP BUTTON */
@@ -241,17 +260,78 @@ transition:0.3s;
 transform:scale(1.1);
 }
 
+/* TABLET */
+
+@media(max-width:1024px){
+
+.hero-text h2{
+font-size:40px;
+}
+
+.icon-area{
+font-size:90px;
+}
+
+}
+
 /* MOBILE */
 
 @media(max-width:768px){
 
+header{
+flex-direction:column;
+gap:10px;
+}
+
+nav{
+justify-content:center;
+}
+
 .hero{
 flex-direction:column;
 text-align:center;
+padding-top:140px;
+}
+
+.hero-text h2{
+font-size:32px;
 }
 
 .icon-area{
-margin-top:40px;
+font-size:80px;
+margin-top:20px;
+}
+
+section{
+padding:80px 6%;
+}
+
+.title{
+font-size:30px;
+}
+
+}
+
+/* SMALL MOBILE */
+
+@media(max-width:480px){
+
+.hero-text h2{
+font-size:26px;
+}
+
+nav a{
+font-size:14px;
+margin:6px 8px;
+}
+
+.btn{
+padding:10px 22px;
+font-size:14px;
+}
+
+.gallery img{
+height:180px;
 }
 
 }
@@ -276,7 +356,6 @@ margin-top:40px;
 
 </header>
 
-
 <section class="hero">
 
 <div class="hero-text">
@@ -293,14 +372,11 @@ High quality foam replacement and polishing service.
 </div>
 
 <div class="icon-area">
-
 🛋️
 🪑
-
 </div>
 
 </section>
-
 
 <section id="services">
 
@@ -338,7 +414,6 @@ Recaining Of Steel Chair, Cushion Chair Repair And Supplier, Cushion Sofa Repair
 
 </section>
 
-
 <section id="gallery">
 
 <h2 class="title">Our Work</h2>
@@ -354,7 +429,6 @@ Recaining Of Steel Chair, Cushion Chair Repair And Supplier, Cushion Sofa Repair
 </div>
 
 </section>
-
 
 <section id="contact">
 
@@ -376,13 +450,11 @@ Recaining Of Steel Chair, Cushion Chair Repair And Supplier, Cushion Sofa Repair
 
 </section>
 
-
 <footer>
 
 <p>© 2026 Jay Prakash Furniture & Sofa Repair</p>
 
 </footer>
-
 
 <a class="whatsapp" href="https://wa.me/919667073349?text=Hello%20I%20want%20Furniture%20Repair%20Service" target="_blank">
 Chat on WhatsApp
